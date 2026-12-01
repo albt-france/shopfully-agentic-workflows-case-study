@@ -1,0 +1,14 @@
+function,process,step_no,step,frequency,assumed_minutes,error_rate,automatable_share,risk_1to5,feasibility_1to5
+Finance,monthly_revenue_close,1,Export delivery and billing data,monthly,240,0.05,0.9,3,5
+Finance,monthly_revenue_close,2,Match invoices and credit notes to delivery,monthly,720,0.12,0.7,5,4
+Finance,monthly_revenue_close,3,Investigate and classify gaps,monthly,480,0.15,0.5,5,3
+Finance,monthly_revenue_close,4,Draft close commentary,monthly,180,0.08,0.6,3,4
+Finance,monthly_revenue_close,5,Review and sign-off,monthly,120,0.02,0.0,4,1
+Sales,account_meeting_prep,1,Pull campaign results for the account,per_meeting,35,0.1,0.9,2,5
+Sales,account_meeting_prep,2,Read support tickets and notes,per_meeting,20,0.05,0.6,3,4
+Sales,account_meeting_prep,3,Build the account brief,per_meeting,40,0.08,0.6,3,4
+Sales,account_meeting_prep,4,Spot renewal risk and upsell,per_meeting,15,0.2,0.4,4,3
+Marketing,campaign_analysis,1,Pull campaign metrics,per_campaign,30,0.1,0.9,2,5
+Marketing,campaign_analysis,2,Compare with last year and benchmarks,per_campaign,45,0.15,0.7,4,4
+Marketing,campaign_analysis,3,Check holidays and data anomalies,per_campaign,25,0.25,0.6,4,4
+Marketing,campaign_analysis,4,Write the campaign summary,per_campaign,30,0.05,0.6,2,4

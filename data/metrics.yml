@@ -1,0 +1,122 @@
+# Semantic layer: one definition per metric. The agents never write metric SQL themselves; they ask for a metric by name.
+# source views are built by sql/01_staging.sql (deduplicated delivery, invoices, credit notes).
+version: 1
+sources:
+  delivery:
+    view: stg_delivery_daily        # one row per campaign and day, duplicates removed
+    time_column: date
+    dimensions: [retailer_id, country, sector, format, campaign_id, region_nuts2]
+  billing:
+    view: stg_billing_monthly       # one row per campaign and service month
+    time_column: service_month_start
+    dimensions: [retailer_id, country, sector, format, campaign_id]
+
+metrics:
+  impressions:
+    label: Impressions
+    description: Number of times a flyer or offer was displayed in a feed.
+    type: sum
+    source: delivery
+    numerator: impressions
+    unit: count
+    owner: Marketing
+    synonyms: [impressions, impression]
+  flyer_views:
+    label: Flyer views
+    description: Number of times a digital flyer was opened (deduplicated tracking events).
+    type: sum
+    source: delivery
+    numerator: flyer_views
+    unit: count
+    owner: Sales
+    synonyms: [flyer views, views, flyer openings]
+  clicks:
+    label: Clicks
+    description: Clicks on an offer, a store locator or a store page inside a flyer.
+    type: sum
+    source: delivery
+    numerator: clicks
+    unit: count
+    owner: Marketing
+    synonyms: [clicks, click]
+  store_visits:
+    label: Estimated store visits
+    description: Modelled store visits attributed to the campaign (an estimate, not a count of people).
+    type: sum
+    source: delivery
+    numerator: store_visits_est
+    unit: count
+    owner: Marketing
+    synonyms: [store visits, visits, footfall, estimated visits]
+  flyer_ctr:
+    label: Flyer CTR (sales definition)
+    description: Clicks divided by flyer views. Used by Sales in account reviews.
+    type: ratio
+    source: delivery
+    numerator: clicks
+    denominator: flyer_views
+    unit: percent
+    owner: Sales
+    synonyms: [flyer ctr, sales ctr, click-through rate on views]
+  impression_ctr:
+    label: Impression CTR (marketing definition)
+    description: Clicks divided by impressions. Used by Marketing in campaign analysis.
+    type: ratio
+    source: delivery
+    numerator: clicks
+    denominator: impressions
+    unit: percent
+    owner: Marketing
+    synonyms: [impression ctr, marketing ctr, click-through rate on impressions]
+  view_rate:
+    label: View rate
+    description: Flyer views divided by impressions.
+    type: ratio
+    source: delivery
+    numerator: flyer_views
+    denominator: impressions
+    unit: percent
+    owner: Marketing
+    synonyms: [view rate, open rate]
+  visit_rate:
+    label: Visit rate
+    description: Estimated store visits divided by clicks.
+    type: ratio
+    source: delivery
+    numerator: store_visits_est
+    denominator: clicks
+    unit: percent
+    owner: Marketing
+    synonyms: [visit rate, visits per click, click to visit]
+  invoiced_revenue:
+    label: Invoiced revenue
+    description: Invoiced amount for the service month, before credit notes (EUR).
+    type: sum
+    source: billing
+    numerator: invoiced_eur
+    unit: eur
+    owner: Finance
+    synonyms: [invoiced revenue, invoiced, billings, gross revenue]
+  credit_notes:
+    label: Credit notes
+    description: Credit notes for the service month (EUR, positive amounts), whatever the month they were booked in.
+    type: sum
+    source: billing
+    numerator: credited_eur
+    unit: eur
+    owner: Finance
+    synonyms: [credit notes, credits, refunds]
+  net_revenue:
+    label: Net revenue
+    description: Invoiced revenue minus credit notes, by service month (EUR).
+    type: sum
+    source: billing
+    numerator: net_eur
+    unit: eur
+    owner: Finance
+    synonyms: [net revenue, revenue, turnover]
+
+# terms that mean different things to different teams: the agents must not guess
+ambiguous_terms:
+  ctr: [flyer_ctr, impression_ctr]
+  click-through rate: [flyer_ctr, impression_ctr]

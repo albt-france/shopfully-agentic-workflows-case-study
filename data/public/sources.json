@@ -1,0 +1,44 @@
+{
+  "ai_adoption": {
+    "dataset": "isoc_eb_ai",
+    "query": "isoc_eb_ai?geo=IT&geo=ES&geo=FR&geo=DE&geo=EU27_2020&indic_is=E_AI_TANY&unit=PC_ENT&sinceTimePeriod=2023",
+    "updated": "2026-06-15T11:00:00+0200",
+    "rows": 60,
+    "extracted": "2026-12-01",
+    "last_period": "2025"
+  },
+  "retail_volume": {
+    "dataset": "sts_trtu_m",
+    "query": "sts_trtu_m?geo=IT&geo=ES&geo=FR&geo=DE&nace_r2=G47&indic_bt=VOL_SLS&s_adj=SCA&unit=I21&sinceTimePeriod=2024-01",
+    "updated": "2026-12-01T11:00:00+0100",
+    "rows": 132,
+    "extracted": "2026-12-01",
+    "last_period": "2026-09"
+  },
+  "food_prices": {
+    "dataset": "prc_hicp_minr",
+    "query": "prc_hicp_minr?geo=IT&geo=ES&geo=FR&geo=DE&coicop18=CP01&unit=RCH_A&sinceTimePeriod=2025-06",
+    "updated": "2026-12-01T11:00:00+0100",
+    "rows": 68,
+    "extracted": "2026-12-01",
+    "last_period": "2026-10"
+  },
+  "online_buyers": {
+    "dataset": "isoc_ec_ib20",
+    "query": "isoc_ec_ib20?geo=IT&geo=ES&geo=FR&geo=DE&geo=EU27_2020&indic_is=I_BUY3&ind_type=IND_TOTAL&unit=PC_IND&time=2024&time=2025",
+    "updated": "2026-04-17T11:00:00+0200",
+    "rows": 10,
+    "extracted": "2026-12-01",
+    "last_period": "2025"
+  },
+  "holidays": {
+    "source": "date.nager.at /api/v3/PublicHolidays",
+    "rows": 85,
+    "extracted": "2026-12-01"
+  },
+  "vies": {
+    "isValid": true,
+    "name": "SHOPFULLY SPA",
+    "checked": "2026-12-01"
+  }
+}

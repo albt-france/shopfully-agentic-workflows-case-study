@@ -1,0 +1,26 @@
+credit_note_id,invoice_id,campaign_id,retailer_id,service_month,amount_eur,booking_date,reason
+CN-0001,INV-0066,C00066,R051,2025-06,53.4,2025-06-23,make-good: under-delivery
+CN-0002,INV-0033,C00033,R031,2025-06,122.31,2025-06-24,make-good: under-delivery
+CN-0003,INV-0030,C00030,R018,2025-06,462.33,2025-06-25,make-good: under-delivery
+CN-0004,INV-0060,C00060,R044,2025-06,507.2,2025-06-27,make-good: under-delivery
+CN-0005,INV-0031,C00031,R019,2025-06,105.6,2025-06-27,make-good: under-delivery
+CN-0006,INV-0136,C00087,R041,2025-07,191.02,2025-07-24,make-good: under-delivery
+CN-0007,INV-0260,C00164,R006,2025-08,48.34,2025-08-22,make-good: under-delivery
+CN-0008,INV-0248,C00152,R060,2025-08,59.4,2025-08-26,make-good: under-delivery
+CN-0009,INV-0355,C00213,R042,2025-09,206.87,2025-09-26,make-good: under-delivery
+CN-0010,INV-0343,C00201,R005,2025-09,135.2,2025-09-26,make-good: under-delivery
+CN-0011,INV-0454,C00265,R024,2025-10,320.72,2025-10-21,make-good: under-delivery
+CN-0012,INV-0434,C00245,R031,2025-10,99.42,2025-10-23,make-good: under-delivery
+CN-0013,INV-0533,C00301,R048,2025-11,194.49,2025-11-22,make-good: under-delivery
+CN-0014,INV-0562,C00330,R035,2025-11,92.19,2025-11-25,make-good: under-delivery
+CN-0015,INV-0589,C00302,R011,2025-12,65.63,2025-12-22,make-good: under-delivery
+CN-0016,INV-0627,C00352,R014,2025-12,408.55,2025-12-25,make-good: under-delivery
+CN-0017,INV-0942,C00543,R010,2026-03,48.1,2026-03-25,make-good: under-delivery
+CN-0018,INV-1113,C00629,R029,2026-05,47.37,2026-05-21,make-good: under-delivery
+CN-0019,INV-1166,C00641,R010,2026-06,365.36,2026-06-22,make-good: under-delivery
+CN-0020,INV-1183,C00658,R024,2026-06,201.63,2026-06-23,make-good: under-delivery
+CN-0021,INV-1197,C00672,R019,2026-06,13.05,2026-06-24,make-good: under-delivery
+CN-0022,INV-1310,C00717,R058,2026-08,865.95,2026-08-22,make-good: under-delivery
+CN-0023,INV-1435,C00773,R017,2026-10,213.43,2026-11-04,make-good: under-delivery
+CN-0024,INV-1541,C00843,R054,2026-11,106.32,2026-11-27,make-good: under-delivery
+CN-0025,INV-1521,C00823,R033,2026-11,206.87,2026-11-27,make-good: under-delivery

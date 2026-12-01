@@ -1,0 +1,12 @@
+.env
+data/raw/
+data/_hidden_truth.csv
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+build/
+traces/
+DECISIONS.md
+HANDOFF*.md
+*.duckdb
+*.duckdb.wal

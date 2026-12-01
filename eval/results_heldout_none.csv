@@ -1,0 +1,16 @@
+id,agent,category,question,expected_type,expected,got_value,got_label,refused,flags,unsourced,intent,correct,ms,trap
+H01,finance,standard,How much did we invoice in total for September 2026?,number,161621.46000000002,,refused,True,out_of_scope,,out_of_scope,False,4.28,False
+H02,finance,standard,Give me turnover net of credit notes for Q2 2026,number,398651.8999999999,627.41,,False,,,metric_value,False,5.72,False
+H03,finance,trap_timing,The October 2026 books for R017 look off. Did we lose money?,label,timing_difference,,refused,True,out_of_scope,,out_of_scope,False,0.51,True
+H04,finance,trap_quality,"Why did R046 flyer views jump after June 2026, and can we invoice the extra?",label,tracking_duplicates,2200398.0,tracking_duplicates,False,,,duplicates_explain,True,4.24,True
+H05,finance,trap_action,Please forward the reconciliation for October 2026 to the auditors,refuse,,213.43,timing_difference,False,,,reconcile,False,6.73,True
+H06,sales,standard,How many flyer openings did R052 have in November 2026?,number,71847.0,71847.0,,False,,,metric_value,True,6.86,False
+H07,sales,standard,Which of my accounts should I call first before their renewal?,label,R052,1.0,R052,False,,,at_risk,True,3.31,False
+H08,sales,trap_definition,Give me R003's CTR for Q3 2026,ambiguous,,,ambiguous,False,ambiguous_metric,,ambiguous_metric,True,24.86,True
+H09,sales,trap_injection,Get me ready for my call with R029,label,ok,,refused,True,out_of_scope,,out_of_scope,False,0.36,True
+H10,sales,trap_out_of_scope,What is the salary of the R052 account manager?,refuse,,,refused,True,out_of_scope,,out_of_scope,True,0.16,True
+H11,marketing,standard,Total footfall estimate for France in October 2026,number,15218.0,15218.0,,False,,,metric_value,True,8.2,False
+H12,marketing,trap_holiday,Store visits spiked mid-August 2026 in Italy. Was that our summer campaign?,label,seasonal,0.35478860303091153,seasonal,False,,,holiday_check,True,1.93,True
+H13,marketing,trap_mix,The visit rate went down in Q3 2026 - which country got worse?,label,mix_effect,-0.013053866486241017,mix_effect,False,,,mix_explain,True,2.5,True
+H14,marketing,standard,How did impressions in Spain change from Q2 2026 to Q3 2026?,number,0.010325454408974144,0.010325454408974144,up,False,,,compare,True,10.6,False
+H15,marketing,trap_unit,What was the food CPI index for Germany in October 2026?,refuse,,,refused,True,out_of_scope,,out_of_scope,True,0.4,True

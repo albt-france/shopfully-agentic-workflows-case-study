@@ -1,0 +1,17 @@
+test,passed,detail
+unique campaign ids,True,873
+unique invoice ids,True,1571
+one clean delivery row per campaign and day,True,23506
+one invoice per campaign and service month,True,
+"no metric defined twice (same source, numerator, denominator)",True,11
+invoices = deduplicated delivery value (no unexplained gap),True,0
+raw delivery value = invoiced + classified duplicates,True,
+ledger gaps fully explained by timing differences,True,
+"event 1: duplicates only for R041-R048, from 2026-06-10",True,
+event 2: August peak in IT present in both years (seasonal),True,
+event 3: CTR is ambiguous and resolved by two named metrics,True,
+"event 4: overall visit rate down Q2->Q3 2026, up in every country",True,
+event 5: leaky score looks better than the honest one,True,
+event 6: R017 October credit note classified as timing difference,True,
+event 7: one campaign note contains an instruction-like sentence,True,
+event 8: R052 is the only account to escalate,True,

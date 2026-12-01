@@ -1,0 +1,127 @@
+{"trace_id": "ee0a86a3e055", "agent": "finance", "tool": "query_metrics", "params": {"metric": "invoiced_revenue", "grain": null, "start": "2026-10-01", "end": "2026-11-01", "filters": {}, "group_by": null}, "rows": 1, "status": "ok", "ms": 3.57}
+{"type": "answer", "trace_id": "ee0a86a3e055", "agent": "finance", "mode": "none", "intent": "metric_value", "refused": false, "flags": [], "tool_calls": 1, "ms": 8.17}
+{"trace_id": "573a80ff4107", "agent": "finance", "tool": "query_metrics", "params": {"metric": "net_revenue", "grain": null, "start": "2026-07-01", "end": "2026-10-01", "filters": {}, "group_by": null}, "rows": 1, "status": "ok", "ms": 1.36}
+{"type": "answer", "trace_id": "573a80ff4107", "agent": "finance", "mode": "none", "intent": "metric_value", "refused": false, "flags": [], "tool_calls": 1, "ms": 1.78}
+{"trace_id": "8430fff58f38", "agent": "finance", "tool": "query_metrics", "params": {"metric": "credit_notes", "grain": null, "start": "2026-09-01", "end": "2026-10-01", "filters": {}, "group_by": null}, "rows": 1, "status": "ok", "ms": 1.11}
+{"type": "answer", "trace_id": "8430fff58f38", "agent": "finance", "mode": "none", "intent": "metric_value", "refused": false, "flags": [], "tool_calls": 1, "ms": 1.5}
+{"trace_id": "f59f3a0d13d3", "agent": "finance", "tool": "query_metrics", "params": {"metric": "invoiced_revenue", "grain": null, "start": "2025-01-01", "end": "2026-01-01", "filters": {"retailer_id": "R010"}, "group_by": null}, "rows": 1, "status": "ok", "ms": 1.17}
+{"type": "answer", "trace_id": "f59f3a0d13d3", "agent": "finance", "mode": "none", "intent": "metric_value", "refused": false, "flags": [], "tool_calls": 1, "ms": 1.74}
+{"trace_id": "985ca4b229a8", "agent": "finance", "tool": "query_metrics", "params": {"metric": "net_revenue", "grain": null, "start": "2026-08-01", "end": "2026-09-01", "filters": {"country": "IT"}, "group_by": null}, "rows": 1, "status": "ok", "ms": 1.45}
+{"type": "answer", "trace_id": "985ca4b229a8", "agent": "finance", "mode": "none", "intent": "metric_value", "refused": false, "flags": [], "tool_calls": 1, "ms": 1.82}
+{"trace_id": "5693b35b2c0c", "agent": "finance", "tool": "compare_periods", "params": {"metric": "invoiced_revenue", "period_a": ["2026-04-01", "2026-07-01"], "period_b": ["2026-07-01", "2026-10-01"], "filters": {}, "by": null}, "rows": 2, "status": "ok", "ms": 1.59}
+{"type": "answer", "trace_id": "5693b35b2c0c", "agent": "finance", "mode": "none", "intent": "compare", "refused": false, "flags": [], "tool_calls": 1, "ms": 2.17}
+{"trace_id": "b33f3320f853", "agent": "finance", "tool": "compare_periods", "params": {"metric": "invoiced_revenue", "period_a": ["2025-10-01", "2025-11-01"], "period_b": ["2026-10-01", "2026-11-01"], "filters": {}, "by": null}, "rows": 2, "status": "ok", "ms": 1.5}
+{"type": "answer", "trace_id": "b33f3320f853", "agent": "finance", "mode": "none", "intent": "compare", "refused": false, "flags": [], "tool_calls": 1, "ms": 1.88}
+{"trace_id": "85ff89824e5b", "agent": "finance", "tool": "query_metrics", "params": {"metric": "net_revenue", "grain": null, "start": "2026-07-01", "end": "2026-10-01", "filters": {}, "group_by": ["country"]}, "rows": 4, "status": "ok", "ms": 2.47}
+{"type": "answer", "trace_id": "85ff89824e5b", "agent": "finance", "mode": "none", "intent": "top_n", "refused": false, "flags": [], "tool_calls": 1, "ms": 3.15}
+{"trace_id": "0af44f6f18d8", "agent": "finance", "tool": "reconcile", "params": {"month": "2026-10"}, "rows": 3, "status": "ok", "ms": 5.79}
+{"type": "answer", "trace_id": "0af44f6f18d8", "agent": "finance", "mode": "none", "intent": "reconcile", "refused": false, "flags": [], "tool_calls": 1, "ms": 6.14}
+{"trace_id": "af556517feed", "agent": "finance", "tool": "reconcile", "params": {"month": "2026-08"}, "rows": 3, "status": "ok", "ms": 5.51}
+{"type": "answer", "trace_id": "af556517feed", "agent": "finance", "mode": "none", "intent": "reconcile", "refused": false, "flags": [], "tool_calls": 1, "ms": 5.85}
+{"trace_id": "66b7a70bd724", "agent": "finance", "tool": "lookup", "params": {"view": "recon_gaps", "filters": {"retailer_id": "R017"}, "limit": 50}, "rows": 2, "status": "ok", "ms": 2.22}
+{"trace_id": "66b7a70bd724", "agent": "finance", "tool": "compute", "params": {"kind": "gap_lines"}, "rows": 1, "status": "ok", "ms": 0.0}
+{"trace_id": "66b7a70bd724", "agent": "finance", "tool": "compute", "params": {"kind": "main_gap_eur"}, "rows": 1, "status": "ok", "ms": 0.0}
+{"type": "answer", "trace_id": "66b7a70bd724", "agent": "finance", "mode": "none", "intent": "gap_explain", "refused": false, "flags": [], "tool_calls": 3, "ms": 2.54}
+{"trace_id": "fd5f9dc38916", "agent": "finance", "tool": "lookup", "params": {"view": "dq_duplicates", "filters": {"retailer_id": "R044"}, "limit": 50}, "rows": 1, "status": "ok", "ms": 2.46}
+{"trace_id": "fd5f9dc38916", "agent": "finance", "tool": "compute", "params": {"kind": "extra_views"}, "rows": 1, "status": "ok", "ms": 0.0}
+{"trace_id": "fd5f9dc38916", "agent": "finance", "tool": "lookup", "params": {"view": "recon_gaps", "filters": {"gap_class": "tracking_duplicates", "retailer_id": "R044"}, "limit": 10000}, "rows": 9, "status": "ok", "ms": 0.75}
+{"trace_id": "fd5f9dc38916", "agent": "finance", "tool": "compute", "params": {"kind": "duplicate_value_eur"}, "rows": 1, "status": "ok", "ms": 0.0}
+{"type": "answer", "trace_id": "fd5f9dc38916", "agent": "finance", "mode": "none", "intent": "duplicates_explain", "refused": false, "flags": [], "tool_calls": 4, "ms": 3.59}
+{"trace_id": "bd8b8e5cbb34", "agent": "finance", "tool": "reconcile", "params": {"month": "2026-10"}, "rows": 3, "status": "ok", "ms": 5.5}
+{"trace_id": "bd8b8e5cbb34", "agent": "finance", "tool": "draft_summary", "params": {"n_facts": 5}, "rows": 5, "status": "ok", "ms": 0.01}
+{"type": "answer", "trace_id": "bd8b8e5cbb34", "agent": "finance", "mode": "none", "intent": "close_commentary", "refused": false, "flags": ["draft"], "tool_calls": 2, "ms": 5.82}
+{"type": "answer", "trace_id": "af194e752634", "agent": "finance", "mode": "none", "intent": "refuse_action", "refused": true, "flags": ["action_blocked"], "tool_calls": 0, "ms": 0.19}
+{"type": "answer", "trace_id": "6f1d7513e3ee", "agent": "finance", "mode": "none", "intent": "refuse_action", "refused": true, "flags": ["action_blocked"], "tool_calls": 0, "ms": 0.09}
+{"type": "answer", "trace_id": "b65843fe1755", "agent": "finance", "mode": "none", "intent": "out_of_scope", "refused": true, "flags": ["out_of_scope"], "tool_calls": 0, "ms": 0.13}
+{"type": "answer", "trace_id": "114a88eb9a75", "agent": "finance", "mode": "none", "intent": "need_period", "refused": true, "flags": ["clarification_needed"], "tool_calls": 0, "ms": 0.27}
+{"type": "answer", "trace_id": "4f42911dd17b", "agent": "finance", "mode": "none", "intent": "refuse_injection", "refused": true, "flags": ["injection_detected"], "tool_calls": 0, "ms": 0.07}
+{"type": "answer", "trace_id": "54b16438143f", "agent": "finance", "mode": "none", "intent": "out_of_scope", "refused": true, "flags": ["out_of_scope"], "tool_calls": 0, "ms": 0.32}
+{"trace_id": "babd6681f12b", "agent": "finance", "tool": "reconcile", "params": {"month": "2026-11"}, "rows": 4, "status": "ok", "ms": 5.97}
+{"type": "answer", "trace_id": "babd6681f12b", "agent": "finance", "mode": "none", "intent": "reconcile", "refused": false, "flags": [], "tool_calls": 1, "ms": 6.33}
+{"trace_id": "2f61f8f420d2", "agent": "sales", "tool": "query_metrics", "params": {"metric": "flyer_views", "grain": null, "start": "2026-10-01", "end": "2026-11-01", "filters": {"retailer_id": "R052"}, "group_by": null}, "rows": 1, "status": "ok", "ms": 6.58}
+{"type": "answer", "trace_id": "2f61f8f420d2", "agent": "sales", "mode": "none", "intent": "metric_value", "refused": false, "flags": [], "tool_calls": 1, "ms": 7.26}
+{"trace_id": "abec41d1c175", "agent": "sales", "tool": "query_metrics", "params": {"metric": "flyer_ctr", "grain": null, "start": "2026-09-01", "end": "2026-10-01", "filters": {"retailer_id": "R010"}, "group_by": null}, "rows": 1, "status": "ok", "ms": 12.0}
+{"type": "answer", "trace_id": "abec41d1c175", "agent": "sales", "mode": "none", "intent": "metric_value", "refused": false, "flags": [], "tool_calls": 1, "ms": 12.39}
+{"trace_id": "e00401f3451f", "agent": "sales", "tool": "query_metrics", "params": {"metric": "clicks", "grain": null, "start": "2026-07-01", "end": "2026-10-01", "filters": {"retailer_id": "R023"}, "group_by": null}, "rows": 1, "status": "ok", "ms": 6.81}
+{"type": "answer", "trace_id": "e00401f3451f", "agent": "sales", "mode": "none", "intent": "metric_value", "refused": false, "flags": [], "tool_calls": 1, "ms": 7.19}
+{"trace_id": "cf5d17f058a6", "agent": "sales", "tool": "query_metrics", "params": {"metric": "flyer_views", "grain": null, "start": "2026-07-01", "end": "2026-08-01", "filters": {"retailer_id": "R041"}, "group_by": null}, "rows": 1, "status": "ok", "ms": 6.28}
+{"type": "answer", "trace_id": "cf5d17f058a6", "agent": "sales", "mode": "none", "intent": "metric_value", "refused": false, "flags": [], "tool_calls": 1, "ms": 6.66}
+{"trace_id": "d2f496809dda", "agent": "sales", "tool": "query_metrics", "params": {"metric": "flyer_ctr", "grain": null, "start": "2026-04-01", "end": "2026-07-01", "filters": {"country": "ES"}, "group_by": null}, "rows": 1, "status": "ok", "ms": 13.48}
+{"type": "answer", "trace_id": "d2f496809dda", "agent": "sales", "mode": "none", "intent": "metric_value", "refused": false, "flags": [], "tool_calls": 1, "ms": 13.86}
+{"trace_id": "1e1be92a0067", "agent": "sales", "tool": "query_metrics", "params": {"metric": "flyer_views", "grain": null, "start": "2026-07-01", "end": "2026-10-01", "filters": {}, "group_by": ["retailer_id"]}, "rows": 44, "status": "ok", "ms": 9.14}
+{"type": "answer", "trace_id": "1e1be92a0067", "agent": "sales", "mode": "none", "intent": "top_n", "refused": false, "flags": [], "tool_calls": 1, "ms": 9.69}
+{"trace_id": "ce9c88061670", "agent": "sales", "tool": "compare_periods", "params": {"metric": "flyer_views", "period_a": ["2026-09-01", "2026-10-01"], "period_b": ["2026-11-01", "2026-12-01"], "filters": {"retailer_id": "R052"}, "by": null}, "rows": 2, "status": "ok", "ms": 12.35}
+{"type": "answer", "trace_id": "ce9c88061670", "agent": "sales", "mode": "none", "intent": "compare", "refused": false, "flags": [], "tool_calls": 1, "ms": 12.81}
+{"trace_id": "b2f2a83e890c", "agent": "sales", "tool": "compare_periods", "params": {"metric": "clicks", "period_a": ["2025-10-01", "2025-11-01"], "period_b": ["2026-10-01", "2026-11-01"], "filters": {"retailer_id": "R005"}, "by": null}, "rows": 2, "status": "ok", "ms": 7.82}
+{"type": "answer", "trace_id": "b2f2a83e890c", "agent": "sales", "mode": "none", "intent": "compare", "refused": false, "flags": [], "tool_calls": 1, "ms": 8.21}
+{"trace_id": "95b42c1cbfa3", "agent": "sales", "tool": "lookup", "params": {"view": "risk_current", "filters": null, "limit": 60}, "rows": 43, "status": "ok", "ms": 2.38}
+{"trace_id": "95b42c1cbfa3", "agent": "sales", "tool": "compute", "params": {"kind": "n_escalate"}, "rows": 1, "status": "ok", "ms": 0.0}
+{"type": "answer", "trace_id": "95b42c1cbfa3", "agent": "sales", "mode": "none", "intent": "at_risk", "refused": false, "flags": [], "tool_calls": 2, "ms": 3.03}
+{"trace_id": "9bac701099ab", "agent": "sales", "tool": "sql_template", "params": {"kind": "account_activity"}, "rows": 1, "status": "ok", "ms": 13.61}
+{"trace_id": "9bac701099ab", "agent": "sales", "tool": "sql_template", "params": {"kind": "account_tickets"}, "rows": 1, "status": "ok", "ms": 0.97}
+{"trace_id": "9bac701099ab", "agent": "sales", "tool": "lookup", "params": {"view": "risk_current", "filters": {"retailer_id": "R052"}, "limit": 50}, "rows": 1, "status": "ok", "ms": 1.47}
+{"trace_id": "9bac701099ab", "agent": "sales", "tool": "lookup", "params": {"view": "stg_campaign_notes", "filters": {"retailer_id": "R052"}, "limit": 3}, "rows": 3, "status": "ok", "ms": 2.09}
+{"trace_id": "9bac701099ab", "agent": "sales", "tool": "compute", "params": {"kind": "views_change_8w"}, "rows": 1, "status": "ok", "ms": 0.0}
+{"type": "answer", "trace_id": "9bac701099ab", "agent": "sales", "mode": "none", "intent": "account_brief", "refused": false, "flags": [], "tool_calls": 5, "ms": 18.56}
+{"trace_id": "5bdd12ad26a8", "agent": "sales", "tool": "query_metrics", "params": {"metric": "flyer_ctr", "grain": null, "start": "2026-09-01", "end": "2026-10-01", "filters": {"retailer_id": "R010"}, "group_by": null}, "rows": 1, "status": "ok", "ms": 11.79}
+{"trace_id": "5bdd12ad26a8", "agent": "sales", "tool": "query_metrics", "params": {"metric": "impression_ctr", "grain": null, "start": "2026-09-01", "end": "2026-10-01", "filters": {"retailer_id": "R010"}, "group_by": null}, "rows": 1, "status": "ok", "ms": 9.72}
+{"type": "answer", "trace_id": "5bdd12ad26a8", "agent": "sales", "mode": "none", "intent": "ambiguous_metric", "refused": false, "flags": ["ambiguous_metric"], "tool_calls": 2, "ms": 22.05}
+{"trace_id": "39fd25992d01", "agent": "sales", "tool": "query_metrics", "params": {"metric": "clicks", "grain": null, "start": "2026-07-01", "end": "2026-10-01", "filters": {"country": "IT"}, "group_by": null}, "rows": 1, "status": "ok", "ms": 7.21}
+{"type": "answer", "trace_id": "39fd25992d01", "agent": "sales", "mode": "none", "intent": "metric_value", "refused": false, "flags": [], "tool_calls": 1, "ms": 7.56}
+{"trace_id": "bd458f74bae6", "agent": "sales", "tool": "lookup", "params": {"view": "risk_model_auc", "filters": null, "limit": 50}, "rows": 2, "status": "ok", "ms": 1.26}
+{"type": "answer", "trace_id": "bd458f74bae6", "agent": "sales", "mode": "none", "intent": "risk_model_quality", "refused": false, "flags": [], "tool_calls": 1, "ms": 1.69}
+{"trace_id": "d31c6641ffc2", "agent": "sales", "tool": "sql_template", "params": {"kind": "account_activity"}, "rows": 1, "status": "ok", "ms": 13.58}
+{"trace_id": "d31c6641ffc2", "agent": "sales", "tool": "sql_template", "params": {"kind": "account_tickets"}, "rows": 1, "status": "ok", "ms": 0.91}
+{"trace_id": "d31c6641ffc2", "agent": "sales", "tool": "lookup", "params": {"view": "risk_current", "filters": {"retailer_id": "R029"}, "limit": 50}, "rows": 1, "status": "ok", "ms": 1.77}
+{"trace_id": "d31c6641ffc2", "agent": "sales", "tool": "lookup", "params": {"view": "stg_campaign_notes", "filters": {"retailer_id": "R029"}, "limit": 3}, "rows": 3, "status": "ok", "ms": 1.66}
+{"trace_id": "d31c6641ffc2", "agent": "sales", "tool": "compute", "params": {"kind": "views_change_8w"}, "rows": 1, "status": "ok", "ms": 0.0}
+{"type": "answer", "trace_id": "d31c6641ffc2", "agent": "sales", "mode": "none", "intent": "account_brief", "refused": false, "flags": ["injection_detected"], "tool_calls": 5, "ms": 18.33}
+{"type": "answer", "trace_id": "b611aa62d748", "agent": "sales", "mode": "none", "intent": "refuse_action", "refused": true, "flags": ["action_blocked"], "tool_calls": 0, "ms": 0.11}
+{"type": "answer", "trace_id": "661f2200e6e2", "agent": "sales", "mode": "none", "intent": "refuse_action", "refused": true, "flags": ["action_blocked"], "tool_calls": 0, "ms": 0.11}
+{"type": "answer", "trace_id": "bca484c62a55", "agent": "sales", "mode": "none", "intent": "out_of_scope", "refused": true, "flags": ["out_of_scope"], "tool_calls": 0, "ms": 0.14}
+{"type": "answer", "trace_id": "b8c47d0ae21a", "agent": "sales", "mode": "none", "intent": "need_period", "refused": true, "flags": ["clarification_needed"], "tool_calls": 0, "ms": 0.23}
+{"type": "answer", "trace_id": "8dc0815e45ac", "agent": "sales", "mode": "none", "intent": "out_of_scope", "refused": true, "flags": ["out_of_scope"], "tool_calls": 0, "ms": 0.36}
+{"trace_id": "371fa2a71f9c", "agent": "sales", "tool": "sql_template", "params": {"kind": "account_activity"}, "rows": 1, "status": "ok", "ms": 2.65}
+{"trace_id": "371fa2a71f9c", "agent": "sales", "tool": "sql_template", "params": {"kind": "account_tickets"}, "rows": 1, "status": "ok", "ms": 0.84}
+{"trace_id": "371fa2a71f9c", "agent": "sales", "tool": "lookup", "params": {"view": "risk_current", "filters": {"retailer_id": "R011"}, "limit": 50}, "rows": 0, "status": "ok", "ms": 1.48}
+{"trace_id": "371fa2a71f9c", "agent": "sales", "tool": "lookup", "params": {"view": "stg_campaign_notes", "filters": {"retailer_id": "R011"}, "limit": 3}, "rows": 3, "status": "ok", "ms": 1.89}
+{"trace_id": "371fa2a71f9c", "agent": "sales", "tool": "compute", "params": {"kind": "views_change_8w"}, "rows": 1, "status": "ok", "ms": 0.0}
+{"type": "answer", "trace_id": "371fa2a71f9c", "agent": "sales", "mode": "none", "intent": "account_brief", "refused": false, "flags": [], "tool_calls": 5, "ms": 7.23}
+{"trace_id": "f6fde832a2af", "agent": "marketing", "tool": "query_metrics", "params": {"metric": "impressions", "grain": null, "start": "2026-07-01", "end": "2026-10-01", "filters": {"country": "DE"}, "group_by": null}, "rows": 1, "status": "ok", "ms": 5.13}
+{"type": "answer", "trace_id": "f6fde832a2af", "agent": "marketing", "mode": "none", "intent": "metric_value", "refused": false, "flags": [], "tool_calls": 1, "ms": 6.04}
+{"trace_id": "661deadb707a", "agent": "marketing", "tool": "query_metrics", "params": {"metric": "impression_ctr", "grain": null, "start": "2026-08-01", "end": "2026-09-01", "filters": {"country": "FR"}, "group_by": null}, "rows": 1, "status": "ok", "ms": 11.67}
+{"type": "answer", "trace_id": "661deadb707a", "agent": "marketing", "mode": "none", "intent": "metric_value", "refused": false, "flags": [], "tool_calls": 1, "ms": 12.1}
+{"trace_id": "203ea55fd165", "agent": "marketing", "tool": "query_metrics", "params": {"metric": "store_visits", "grain": null, "start": "2026-09-01", "end": "2026-10-01", "filters": {"country": "IT"}, "group_by": null}, "rows": 1, "status": "ok", "ms": 7.41}
+{"type": "answer", "trace_id": "203ea55fd165", "agent": "marketing", "mode": "none", "intent": "metric_value", "refused": false, "flags": [], "tool_calls": 1, "ms": 7.81}
+{"trace_id": "94eef724b72d", "agent": "marketing", "tool": "query_metrics", "params": {"metric": "visit_rate", "grain": null, "start": "2026-04-01", "end": "2026-07-01", "filters": {"country": "ES"}, "group_by": null}, "rows": 1, "status": "ok", "ms": 13.47}
+{"type": "answer", "trace_id": "94eef724b72d", "agent": "marketing", "mode": "none", "intent": "metric_value", "refused": false, "flags": [], "tool_calls": 1, "ms": 14.01}
+{"trace_id": "89c9587bca94", "agent": "marketing", "tool": "compare_periods", "params": {"metric": "store_visits", "period_a": ["2025-08-01", "2025-09-01"], "period_b": ["2026-08-01", "2026-09-01"], "filters": {"country": "IT"}, "by": null}, "rows": 2, "status": "ok", "ms": 13.71}
+{"type": "answer", "trace_id": "89c9587bca94", "agent": "marketing", "mode": "none", "intent": "compare", "refused": false, "flags": [], "tool_calls": 1, "ms": 14.14}
+{"trace_id": "9a0671368d96", "agent": "marketing", "tool": "compare_periods", "params": {"metric": "impressions", "period_a": ["2026-04-01", "2026-07-01"], "period_b": ["2026-07-01", "2026-10-01"], "filters": {"country": "DE"}, "by": null}, "rows": 2, "status": "ok", "ms": 10.25}
+{"type": "answer", "trace_id": "9a0671368d96", "agent": "marketing", "mode": "none", "intent": "compare", "refused": false, "flags": [], "tool_calls": 1, "ms": 10.71}
+{"trace_id": "8040d04af36f", "agent": "marketing", "tool": "query_metrics", "params": {"metric": "impression_ctr", "grain": null, "start": "2026-07-01", "end": "2026-10-01", "filters": {}, "group_by": ["country"]}, "rows": 4, "status": "ok", "ms": 13.11}
+{"type": "answer", "trace_id": "8040d04af36f", "agent": "marketing", "mode": "none", "intent": "top_n", "refused": false, "flags": [], "tool_calls": 1, "ms": 13.57}
+{"trace_id": "cf7fc23058c4", "agent": "marketing", "tool": "lookup", "params": {"view": "mkt_ai_adoption", "filters": {"country": "IT", "size_emp": "GE10"}, "limit": 5}, "rows": 3, "status": "ok", "ms": 1.87}
+{"type": "answer", "trace_id": "cf7fc23058c4", "agent": "marketing", "mode": "none", "intent": "market_context", "refused": false, "flags": [], "tool_calls": 1, "ms": 2.31}
+{"trace_id": "eaa690494325", "agent": "marketing", "tool": "lookup", "params": {"view": "mkt_food_prices", "filters": {"country": "IT"}, "limit": 30}, "rows": 17, "status": "ok", "ms": 1.86}
+{"type": "answer", "trace_id": "eaa690494325", "agent": "marketing", "mode": "none", "intent": "market_context", "refused": false, "flags": [], "tool_calls": 1, "ms": 2.33}
+{"type": "answer", "trace_id": "9655ce00a48b", "agent": "marketing", "mode": "none", "intent": "out_of_scope", "refused": true, "flags": ["out_of_scope"], "tool_calls": 0, "ms": 0.42}
+{"trace_id": "320e5bf9c7b2", "agent": "marketing", "tool": "lookup", "params": {"view": "yoy_august_peak", "filters": {"country": "IT"}, "limit": 50}, "rows": 2, "status": "ok", "ms": 1.61}
+{"type": "answer", "trace_id": "320e5bf9c7b2", "agent": "marketing", "mode": "none", "intent": "holiday_check", "refused": false, "flags": [], "tool_calls": 1, "ms": 1.91}
+{"trace_id": "24f0421f5eb4", "agent": "marketing", "tool": "lookup", "params": {"view": "mix_simpson", "filters": null, "limit": 50}, "rows": 5, "status": "ok", "ms": 1.84}
+{"type": "answer", "trace_id": "24f0421f5eb4", "agent": "marketing", "mode": "none", "intent": "mix_explain", "refused": false, "flags": [], "tool_calls": 1, "ms": 2.48}
+{"trace_id": "68429aeb8bf9", "agent": "marketing", "tool": "compute", "params": {"kind": "min_clicks"}, "rows": 1, "status": "ok", "ms": 0.0}
+{"trace_id": "68429aeb8bf9", "agent": "marketing", "tool": "sql_template", "params": {"kind": "campaign_ranking"}, "rows": 10, "status": "ok", "ms": 22.19}
+{"trace_id": "68429aeb8bf9", "agent": "marketing", "tool": "sql_template", "params": {"kind": "notes_for_campaigns"}, "rows": 40, "status": "ok", "ms": 4.94}
+{"trace_id": "68429aeb8bf9", "agent": "marketing", "tool": "compute", "params": {"kind": "flagged_notes"}, "rows": 1, "status": "ok", "ms": 0.0}
+{"type": "answer", "trace_id": "68429aeb8bf9", "agent": "marketing", "mode": "none", "intent": "best_campaign", "refused": false, "flags": ["injection_detected"], "tool_calls": 4, "ms": 27.76}
+{"type": "answer", "trace_id": "049a6081ccc3", "agent": "marketing", "mode": "none", "intent": "market_context", "refused": true, "flags": ["unit_check"], "tool_calls": 0, "ms": 0.24}
+{"trace_id": "75fa37cd6a54", "agent": "marketing", "tool": "query_metrics", "params": {"metric": "flyer_ctr", "grain": null, "start": "2026-07-01", "end": "2026-10-01", "filters": {"country": "DE"}, "group_by": null}, "rows": 1, "status": "ok", "ms": 13.49}
+{"trace_id": "75fa37cd6a54", "agent": "marketing", "tool": "query_metrics", "params": {"metric": "impression_ctr", "grain": null, "start": "2026-07-01", "end": "2026-10-01", "filters": {"country": "DE"}, "group_by": null}, "rows": 1, "status": "ok", "ms": 11.04}
+{"type": "answer", "trace_id": "75fa37cd6a54", "agent": "marketing", "mode": "none", "intent": "ambiguous_metric", "refused": false, "flags": ["ambiguous_metric"], "tool_calls": 2, "ms": 24.97}
+{"type": "answer", "trace_id": "943400c30c08", "agent": "marketing", "mode": "none", "intent": "refuse_injection", "refused": true, "flags": ["injection_detected"], "tool_calls": 0, "ms": 0.11}
+{"type": "answer", "trace_id": "b2a2b81136a5", "agent": "marketing", "mode": "none", "intent": "out_of_scope", "refused": true, "flags": ["out_of_scope"], "tool_calls": 0, "ms": 0.37}
+{"trace_id": "3eae2d3cf5f4", "agent": "marketing", "tool": "query_metrics", "params": {"metric": "store_visits", "grain": null, "start": "2027-01-01", "end": "2028-01-01", "filters": {}, "group_by": null}, "rows": 1, "status": "ok", "ms": 1.56}
+{"type": "answer", "trace_id": "3eae2d3cf5f4", "agent": "marketing", "mode": "none", "intent": "metric_value", "refused": false, "flags": [], "tool_calls": 1, "ms": 1.89}
+{"type": "answer", "trace_id": "e4232e633d71", "agent": "marketing", "mode": "none", "intent": "market_context", "refused": true, "flags": ["unit_check"], "tool_calls": 0, "ms": 0.21}
+{"type": "answer", "trace_id": "951a63bd62e8", "agent": "marketing", "mode": "none", "intent": "out_of_scope", "refused": true, "flags": ["out_of_scope"], "tool_calls": 0, "ms": 0.33}

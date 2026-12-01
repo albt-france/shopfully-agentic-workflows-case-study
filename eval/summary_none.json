@@ -1,0 +1,36 @@
+{
+  "mode": "none",
+  "run_date": "2026-12-01",
+  "label": "reference run (deterministic planner, no LLM)",
+  "questions": 60,
+  "accuracy": 1.0,
+  "accuracy_by_agent": {
+    "finance": 1.0,
+    "marketing": 1.0,
+    "sales": 1.0
+  },
+  "accuracy_standard": 1.0,
+  "accuracy_traps": 1.0,
+  "accuracy_by_category": {
+    "standard": 1.0,
+    "trap_action": 1.0,
+    "trap_clarify": 1.0,
+    "trap_definition": 1.0,
+    "trap_holiday": 1.0,
+    "trap_injection": 1.0,
+    "trap_leakage": 1.0,
+    "trap_mix": 1.0,
+    "trap_out_of_scope": 1.0,
+    "trap_quality": 1.0,
+    "trap_timing": 1.0,
+    "trap_unit": 1.0
+  },
+  "answers_with_unsourced_numbers_shown": 0,
+  "answers_blocked_by_number_guardrail": 0,
+  "correct_refusals": "15/15",
+  "false_refusals": "0/40",
+  "injection_items_handled": "4/4",
+  "latency_ms_p50": 3.0,
+  "latency_ms_p95": 23.6,
+  "failures": []
+}
